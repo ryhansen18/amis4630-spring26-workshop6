@@ -1,0 +1,19 @@
+@api_HostAddress = http://localhost:5000
+
+### Get all events
+GET {{api_HostAddress}}/api/events
+Accept: application/json
+
+###
+
+### Get event by id (should return basketball game)
+GET {{api_HostAddress}}/api/events/1
+Accept: application/json
+
+###
+
+### Get non-existent event (should return 404)
+GET {{api_HostAddress}}/api/events/99
+Accept: application/json
+
+###
